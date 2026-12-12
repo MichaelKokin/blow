@@ -1,0 +1,14 @@
+[
+  {
+    "saved": {"reference":"SK-41", "company":"Studio Kite", "location":"Barcelona", "board":"archived", "applied":false},
+    "employer": {"reference":"SK-41", "company":"Studio Kite", "location":"Barcelona", "filled":false, "form":"accepting"}
+  },
+  {
+    "saved": {"reference":"SK-16", "company":"Studio Kite", "location":"Barcelona", "board":"open", "applied":true},
+    "employer": {"reference":"SK-16", "company":"Studio Kite", "location":"Barcelona", "filled":true, "form":"button visible"}
+  },
+  {
+    "saved": {"reference":"SK-87", "company":"Studio Kite", "location":"London", "board":"archived", "applied":false},
+    "employer": {"reference":"SK-87", "company":"Studio Kite", "location":"London", "form":"404"}
+  }
+]
