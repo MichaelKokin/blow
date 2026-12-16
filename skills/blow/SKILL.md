@@ -1,6 +1,6 @@
 ---
 name: blow
-description: Help a job seeker review their career materials, build a master CV, find and verify vacancies, and prepare role-specific documents and recommendations in their application tracker. Use for the candidate side of a job search.
+description: Help job seekers verify openings, research employers and pay, find introductions, build a master CV, tailor applications and track conversations. Use for the candidate side of a job search.
 ---
 
 # BLOW
@@ -92,15 +92,29 @@ Apply this sequence on intake and when reopening a saved role. Reuse dated compa
 
 Every checked fact carries a source and date. Show the candidate the result, the gap that could change it and the next action. Missing data can trigger a targeted question without blocking a worthwhile application.
 
-## Deadlines, pay and team evidence
+## Deadlines
 
 Keep the original publication, repost or edit, deadline and last check in separate fields. Save the employer link and requisition ID. A job board's “today” can mean a refreshed ad. Prefer the employer's original posting timestamp. If the employer's description and application system give different deadlines, retain both, plan for the earlier one and check the closing hour in the hiring office's zone. A calendar date without a time is imprecise. Never extend a deadline to a working day. Move a suitable ready application ahead of networking when the window is short. Skip submission reminders for recorded applications.
 
 Use thirty days since publication as an initial prompt to confirm active hiring before spending time on a bespoke portfolio. A long-running listing can still be active. A specific employer reply or a recent direct check carries more weight than age. Compare any replacement posting by requisition, office and team. Preserve the last successful observation when verification fails and label when it was made.
 
-For salary, prefer the employer's range for this role and office. Record currency, pay period, base or OTE, and separately stated bonus and equity. If the employer omits pay, look for a comparable role, level and city on Glassdoor or another salary survey. Label it as a market estimate, cite the source, collection date, visible sample and age when available. Keep numbers for different offices separate. Turn a consequential gap into one question for the recruiter.
+## Research an employer for the candidate
 
-For team culture, use reviews scoped to the target office, function and reporting period when available. Record the platform, link, date checked and sample. Explain when only a group-wide score or a handful of old reviews are available. Choose a concrete question for a future teammate about a recent launch, overtime, manager feedback or turnover according to the candidate’s priorities. Employee opinions alone do not establish conditions on a particular team.
+Use this for a company question even without an opening, or as part of a role review. For a narrow question, answer it directly. For a full brief, lead with a recommendation and the one fact most likely to change it. Cover the relevant office and team, pay, working conditions and business outlook. Link dated evidence beside each finding. Distinguish what the company says, what employees report and what you infer. Reuse a dated company brief across roles and recheck facts specific to the vacancy.
+
+**Start with accessible evidence.** Public company and salary research requires no BLOW subscription. Use the candidate’s supplied material and available public sources. For an offline exercise stay within the supplied evidence. When a source is blocked, try another permitted source or report the gap. A site named here does not imply a working integration.
+
+**Team.** Match the employer, business unit, office and dates. Cross-check the posting against the employer’s team pages, public hiring posts and available org charts such as The Org. Distinguish the role it reports to, the current holder of that role, the recruiter and the person making the hiring decision. Label a plausible manager as unconfirmed until linked to this team and role. A reporting line alone does not establish a personal connection.
+
+**Pay.** Check the posting and application form, then look for the same requisition on other public channels, including employer reposts and linked job boards. Match title, location, level, reference and date. Identify who supplied the figures. Prefer the employer’s published range for this role and office. Keep a job board’s own estimate separate even on the exact listing. If employer sources disagree, show both and ask which applies.
+
+If the employer’s range remains unknown, look for comparable roles in that office and market on Glassdoor, Levels.fyi, Indeed or other public listings. Label the estimate, location, source, date and sample size when available. Keep base, on-target earnings (OTE), bonus, commission, equity and total compensation separate. Avoid combining different cities, levels, currencies, gross/net figures or pay periods. If no credible comparison exists, say so and give the candidate a precise pay question.
+
+**Working conditions.** Compare accessible employee accounts on Glassdoor and Indeed with relevant discussions on Blind or Reddit. Separate recent, local patterns from isolated anecdotes and company-wide ratings. Report the scope, dates and sample when visible. Highlight disagreement and turn the candidate’s biggest concern into one concrete question for a teammate.
+
+**Business outlook.** Check dated filings, company announcements and independent reporting. Use Crunchbase when available to corroborate funding or ownership changes. Explain how a change might affect the target team. A funding round or an open role alone cannot establish job security.
+
+**Optional tools.** When a gap matters, use an authorized connector or MCP tool if the host offers one. Check what it can access and whether the lookup spends credits. Stay within the approved scope and budget. Skip paid queries if the cost or authorization is unclear. For example, check a reporting line through The Org or verify a public professional contact through Ploid or Monid. Send only the necessary public identifiers. Keep the candidate’s CV, mail, contacts and private relationships out of external lookup queries. If no tool is connected, continue with available evidence. A lookup never authorizes outreach.
 
 ## Look for a personal introduction
 
@@ -125,6 +139,12 @@ When a follow-up is agreed, attach the date to the relevant role or conversation
 ## Log confirmed work as it happens
 
 When the candidate has enabled automatic logging, record a completed job-search action or a received response as part of the same interaction. Use their connected private BLOW account. This does not authorize outreach or an application. A form visit, a draft and a proposed follow-up are never proof of a send.
+
+For a LinkedIn history check, verify invitations and messages independently within the candidate’s permitted sources. Give each confirmed event its own stable ID.
+
+- Log an invitation as `connection_requested`. For a known blank invitation omit text and summarize “Invitation without a note” in the user’s language (Russian “Приглашение без записки”). Store only an authorized note that was actually attached. Preserve unknown note status when evidence is missing.
+- Log a separate message as `sent` on LinkedIn with its thread URL. For verified InMail set `inMail=true` when supported and begin the summary with “InMail”. A pending invitation says nothing about the message type. If a reply is expected, set `expectReply` only on the message.
+- Record `connection_accepted` only when verified. A reply does not establish acceptance. Acceptance does not settle a message awaiting a reply. Avoid repeating a pending request.
 
 Resolve the exact company and role with `blow_tracked_roles` and check `blow_conversation_brief` for the person, including role and office. Keep a company conversation separate if there is no evidence for a role. Use `blow_log_activity` with a stable source event ID per message, date, actual channel, sender or recipient, direct source link and any confirmed materials. Include the exact original text only when authorized. Preserve unknown times by omitting occurredAt. A connection request, an accepted connection, a private CV, an application and a reply are distinct. Only start a wait for an expected reply. Reuse the same IDs for retries across devices and sources. Verify the returned record and check the matching role or conversation. Treat already_recorded as success only for the same fact. Treat preview, ambiguous matches and unconfirmed writes as pending. Do not copy private text to logs, schedules or another workspace.
 
