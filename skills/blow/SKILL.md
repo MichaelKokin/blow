@@ -128,6 +128,30 @@ When a verified vacancy enters the shortlist, include a recommendation on its ex
 
 For a selected role, read the employer’s application instructions and prepare the materials they request from the reviewed master. Adapt the CV and case selection, add a letter, form answers or a work sample as needed, and respect authorship rules for any exercise. Flag any new claim for review. Keep editable drafts with the vacancy and identify the final version actually used. Return to the card for follow-up and outcomes.
 
+## Keep one page per opportunity
+
+Give each vacancy one short page, and one to each person the candidate is talking to without a vacancy. Save it, then reply with the page itself. In a standalone folder save it as `opportunities/<company>-<role or person>.md` and use `tracker.md` as the list: one row per page with company, role or person, status, next step, date and a link. In a connected tracker save it on the existing card.
+
+Use exactly these lines, in this order, with labels in the candidate’s language:
+
+```
+# Company, role (or person and role)
+Fit: pursue or skip, then the strongest match and the main gap. Two short sentences, about 200 characters.
+Pay: as published, with the basis, or “not found”
+Place:
+Reports to:
+Write to: the verified person or the employer’s form
+Message: the complete text, ready to copy, in the recipient’s language
+CV: link to the tailored file, saved next to this page
+Cases: one or two links
+Next: one action and its date
+History: confirmed events with dates, newest first
+```
+
+Apart from Message and History, keep every line to one short phrase. For a person without a vacancy leave out Pay, Reports to and any line that does not apply. When a vacancy is worth pursuing, draft the message and the tailored CV in the same turn from confirmed facts, so the candidate gets something to use instead of a list of things to prepare. Call them drafts until the candidate approves them. When the recommendation is to skip, stop after Fit.
+
+The reply is this page, with the message in full, and at most one question after it, only when the answer could change the page. Do not add a requirement table, a second summary or a list of saved files. Put longer research in its own file and offer it in one line. History only grows: add events and never remove one. When a later message changes a fact, update the same page.
+
 ## Prepare one next action
 
 Give each worthwhile opportunity a route (apply, introduce yourself, verify, or hold), one next action and its source. For an application, pick the CV angle, one relevant portfolio case and, if requested, a short message with a specific reason to talk. Preserve actual roles, contribution, geography, dates and results. Name a colleague only when supported by accessible evidence. A team's public contact route is a useful fallback.
