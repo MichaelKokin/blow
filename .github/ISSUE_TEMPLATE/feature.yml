@@ -1,0 +1,39 @@
+name: Suggest an improvement / Предложить улучшение
+description: Tell us about a situation where BLOW could help more. / Расскажи, где BLOW мог бы помочь лучше.
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Issues are public. Use made-up people and companies. Don’t post real CVs, profiles, messages or screenshots of your tracker.
+
+        Это публичная страница. Придумай людей и компании. Не публикуй настоящие CV, профили, переписку и скриншоты своего трекера.
+  - type: textarea
+    id: scenario
+    attributes:
+      label: Situation / Ситуация
+      description: What were you trying to do? / Что ты хотел сделать?
+      placeholder: I found a role at a made-up studio and wanted to know who I’d report to.
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem / Что помешало
+      description: What was missing or took too long? / Чего не хватило или что заняло слишком много времени?
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: Expected result / Какой результат нужен
+      description: What would a good answer look like? / Как выглядел бы хороший ответ?
+    validations:
+      required: true
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: Personal data / Личные данные
+      options:
+        - label: Everything here is made up or already public. / Здесь только вымышленное или уже публичное.
+          required: true

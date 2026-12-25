@@ -1,0 +1,54 @@
+name: Report a bug / Сообщить об ошибке
+description: BLOW did the wrong thing and you can describe how to repeat it. / BLOW ошибся, и это можно повторить.
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Issues are public. Repeat the problem with made-up data before you post it. Don’t include real CVs, profiles, messages or screenshots of your tracker.
+
+        Это публичная страница. Сначала повтори ошибку на вымышленных данных. Не публикуй настоящие CV, профили, переписку и скриншоты своего трекера.
+  - type: textarea
+    id: steps
+    attributes:
+      label: How to repeat it / Как повторить
+      description: The prompt you sent and any made-up data it needs. / Твой запрос агенту и вымышленные данные для него.
+      placeholder: |
+        1. Open a new chat in an empty folder.
+        2. Send: Use the blow skill …
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: What happened / Что произошло
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What you expected / Чего ты ожидал
+    validations:
+      required: true
+  - type: dropdown
+    id: agent
+    attributes:
+      label: Agent / Агент
+      options:
+        - Claude Code
+        - Codex
+        - Other / Другой
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Agent version and system / Версия агента и система
+      placeholder: Claude Code 2.x, macOS 26
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: Personal data / Личные данные
+      options:
+        - label: I repeated this with made-up data. / Ошибка повторяется на вымышленных данных.
+          required: true
